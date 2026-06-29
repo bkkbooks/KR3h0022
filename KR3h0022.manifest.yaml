@@ -1,0 +1,41 @@
+canonical_identifier: bkk:krp/KR3h0022/v1
+canonical_location: https://kanripo.org/bkk/KR3h0022/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 書史
+  date: '2015-08-24 23:14:18.258757'
+  source:
+    repository: kanripo
+    path: KR3h0022
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3h0022_000.yaml, hash: 'sha256:d1a9b5ba73354fb4844d549355ab047f91a9b0ec79ea9dd6c5218cbe0c381024'}
+  - {seq: 1, filename: KR3h0022_001.yaml, hash: 'sha256:a52a0009f7955451a8619779107364584a7f29e01a4625c7ba9c292243af3751'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3h0022_001.markers.yaml, hash: 'sha256:61ef73ef4e2e5b0ef8c4c8383558ae5c463ae9ae30a731f53a8d631133bfec58'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3h0022_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 13787
+  label: 書史
+  type: section
+  level: 1
+hash: sha256:9d9d401854ac25bfc28e2a496252b65385ab45b6115532d811d24e33459f682b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
