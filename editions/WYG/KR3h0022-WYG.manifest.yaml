@@ -20,7 +20,7 @@ assets:
   - {seq: 0, filename: KR3h0022_000-WYG.yaml, hash: 'sha256:7d6a87a293c23bfd57df42a69cc67916d5e958aabc8b4b705502374811079b48'}
   - {seq: 1, filename: KR3h0022_001-WYG.yaml, hash: 'sha256:42d870db47f5a86d44b31e3f679ff2498164feb4f14d3ee47a70d5a07abbcb36'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3h0022_001-WYG.markers.yaml, hash: 'sha256:f45986a8e8ab36824c9947522daf748c138321c3a21f15d8895c7afb8154e156'}
+  - {seq: 1, role: markers, filename: assets/KR3h0022_001-WYG.markers.yaml, hash: 'sha256:e72c62e26b5209d3543d4a41901116291add0e9e05653ce62a4c1dcdf402c784'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,4 +32,4 @@ table_of_contents:
   label: 書史
   type: section
   level: 1
-hash: sha256:79fe57035fdec054f6a76dbd0680f7a11b98a60307a76da01a0e3fcc9744ccd7
+hash: sha256:a206a067668ae4b113f7c6574f58a792f858f91d71b4756f79a7660ce4a4c73e
